@@ -1,0 +1,4 @@
+# Runtime dependency for live answers (the `ask` command without --mock).
+# The chunker, BM25 index, retrieval, citation validator, and the whole test
+# suite are pure standard library — this is only needed to call the real model.
+anthropic>=0.40
